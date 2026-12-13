@@ -1,0 +1,10 @@
+{
+  "extends": "@react-native/typescript-config",
+ "compilerOptions": {
+    "strict": true,
+"noImplicitOverride": true,
+"target": "ES2022",
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
